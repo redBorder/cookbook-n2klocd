@@ -1,6 +1,14 @@
 cookbook-n2klocd CHANGELOG
 ===============
 
+## 1.0.0
+
+  - Miguel Negrón
+    - [c4ce3ae] Merge pull request #16 from redBorder/improvement/#27292_remove_consul
+  - manegron
+    - [c4ce3ae] Merge pull request #16 from redBorder/improvement/#27292_remove_consul
+    - [ed2c4c5] Remove consul dependencies
+
 ## 0.1.4
 
   - manegron
