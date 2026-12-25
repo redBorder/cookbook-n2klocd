@@ -1,6 +1,14 @@
 cookbook-n2klocd CHANGELOG
 ===============
 
+## 1.0.1
+
+  - Miguel Negrón
+    - [7b359a8] Merge pull request #17 from redBorder/improvement/restart_on_failure
+  - manegron
+    - [7b359a8] Merge pull request #17 from redBorder/improvement/restart_on_failure
+    - [714f5ec] Restart n2klocd when it dies
+
 ## 1.0.0
 
   - Miguel Negrón
