@@ -1,6 +1,13 @@
 cookbook-n2klocd CHANGELOG
 ===============
 
+## 1.0.2
+
+  - Miguel Negrón
+    - [fad54e7] Merge pull request #18 from redBorder/feature/sbom
+  - manegron
+    - [fad54e7] Generate the SBOM and the vulnerability report of each release
+
 ## 1.0.1
 
   - Miguel Negrón
