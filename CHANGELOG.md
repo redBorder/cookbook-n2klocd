@@ -1,6 +1,13 @@
 cookbook-n2klocd CHANGELOG
 ===============
 
+## 1.0.3
+
+  - Miguel Negrón
+    - [cafb017] Merge pull request #19 from redBorder/improvement/#27985_pin_ci_tools
+  - manegron
+    - [08761a9] Pin the CI tools and restrict the workflow token
+
 ## 1.0.2
 
   - Miguel Negrón
