@@ -1,6 +1,13 @@
 cookbook-n2klocd CHANGELOG
 ===============
 
+## 1.0.4
+
+  - Miguel Negrón
+    - [b3b8c89] Merge pull request #23 from redBorder/improvement/#28023_actions_node24
+  - manegron
+    - [23f4966] Update the pinned actions to their Node 24 versions
+
 ## 1.0.3
 
   - Miguel Negrón
