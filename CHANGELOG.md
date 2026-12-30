@@ -1,6 +1,13 @@
 cookbook-n2klocd CHANGELOG
 ===============
 
+## 1.0.5
+
+  - Miguel Negrón
+    - [8abef89] Merge pull request #24 from redBorder/improvement/#28026_cookbook_sbom_deps
+  - manegron
+    - [e0bf7d9] Add the cookbook dependencies and the installed packages to the SBOM
+
 ## 1.0.4
 
   - Miguel Negrón
